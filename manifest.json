@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "name": "RightClick Unchained: Absolute Copy & Select Enabler",
   "short_name": "RightClick Unchained",
-  "version": "1.0.0",
-  "description": "Restore right-click, text selection, copy, paste, and drag on restricted websites. Manifest V3 native, privacy-first, 0 tracking.",
+  "version": "1.0.2",
+  "description": "Enable right click, allow copy and restore text selection on sites that block them. Per-site control, Text Lasso, no tracking.",
   "author": "JehadurRE",
   "homepage_url": "https://github.com/JehadurRE/rightclick-unchained",
   "icons": {
