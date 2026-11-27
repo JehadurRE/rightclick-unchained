@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     // Preferences
     prefDefaultMode.value = data.defaultMode || 'smart';
-    prefRemoveOverlays.checked = data.removeOverlays !== false;
+    if (prefRemoveOverlays) prefRemoveOverlays.checked = data.removeOverlays !== false;
     prefGlobalEnabled.checked = data.globalEnabled !== false;
 
     // Rules
@@ -161,7 +161,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     chrome.storage.local.set({ defaultMode: prefDefaultMode.value });
   });
 
-  prefRemoveOverlays.addEventListener('change', () => {
+  if (prefRemoveOverlays) prefRemoveOverlays.addEventListener('change', () => {
     chrome.storage.local.set({ removeOverlays: prefRemoveOverlays.checked });
   });
 
