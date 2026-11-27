@@ -38,7 +38,7 @@ assert(fs.existsSync(manifestPath), 'manifest.json exists on disk');
 const manifestContent = JSON.parse(fs.readFileSync(manifestPath, 'utf-8'));
 assert(manifestContent.manifest_version === 3, 'manifest_version is strictly 3');
 assert(manifestContent.name && manifestContent.name.length > 0, 'manifest contains valid extension name');
-assert(manifestContent.version === '1.0.0', 'version is 1.0.0');
+assert(manifestContent.version === '1.0.2', 'version is 1.0.2');
 assert(manifestContent.author === 'JehadurRE', 'author attribution matches JehadurRE');
 assert(manifestContent.background && manifestContent.background.service_worker, 'service worker background configured');
 
